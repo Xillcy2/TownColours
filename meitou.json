@@ -1,0 +1,8 @@
+{
+  "id": "TownColours",
+  "apiVersion": 1,
+  "assemblies": [
+    "TownColours.dll"
+  ],
+  "entry": "TownColours.TownColoursMod"
+}

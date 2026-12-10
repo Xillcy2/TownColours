@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Offline checks of TownColours against a real game: the renderer members found by name and every Harmony patch applied for real (then removed),
+    the renderer access tried on the game's own types, and the building roles read from the real Kenshi data. Built against either layout like the
+    mod (Directory.Build.props): build with dotnet build -c Release [-p:MeitouLayout=Classic] [-p:GameDir=folder], run TownColoursCheck.exe [hooks, roles or all].
+  -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <MeitouGamePrivate>true</MeitouGamePrivate>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\TownColours.csproj" />
+    <!-- The game this build is for: the check reads it unless MEITOU_GAME_DIR says otherwise. -->
+    <AssemblyAttribute Include="System.Reflection.AssemblyMetadataAttribute">
+      <_Parameter1>GameDir</_Parameter1>
+      <_Parameter2>$(GameDir)</_Parameter2>
+    </AssemblyAttribute>
+  </ItemGroup>
+  <Import Project="$(MeitouDualDir)Meitou.GameRefs.targets" />
+</Project>

@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Town Colours for Meitou: building colours by what the building is (code-mod API v1). Built twice by MeitouMods/_dual (Directory.Build.props); the game supplies its DLLs. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>TownColours.$(MeitouLayout)</AssemblyName>
+    <RootNamespace>TownColours</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="TownColoursCheck\**" />
+    <InternalsVisibleTo Include="TownColoursCheck" />
+  </ItemGroup>
+  <Import Project="$(MeitouDualDir)Meitou.GameRefs.targets" />
+</Project>

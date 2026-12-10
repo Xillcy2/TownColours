@@ -1,0 +1,738 @@
+{
+ "title": "Town Colours",
+ "description": "Town buildings coloured by what they are.",
+ "file": "TownColours.settings.json",
+ "settings": [
+  {
+   "id": "enabled",
+   "label": "Town colours",
+   "type": "toggle",
+   "default": true,
+   "applies": "live",
+   "help": "Off: every building as the game draws it."
+  },
+  {
+   "id": "look",
+   "label": "Look",
+   "type": "choice",
+   "options": [
+    {
+     "value": "tint",
+     "label": "Tinted (natural)"
+    },
+    {
+     "value": "overlay",
+     "label": "Overlay (vivid)"
+    }
+   ],
+   "default": "tint",
+   "applies": "live",
+   "help": "Tinted: the colour mixes into the building's own textures. Overlay: a strong wash of colour, like the highlight on signs."
+  },
+  {
+   "id": "strength",
+   "label": "Colour strength",
+   "type": "number",
+   "min": 0,
+   "max": 1,
+   "step": 0.05,
+   "default": 0.7,
+   "applies": "live",
+   "help": "0 is no colour, 1 the full colour. The colour mixes with the building's own textures."
+  },
+  {
+   "id": "signs",
+   "label": "Colour signs too",
+   "type": "toggle",
+   "default": true,
+   "applies": "live",
+   "help": "Shop and bar signs take their building's colour."
+  },
+  {
+   "type": "header",
+   "label": "Colours"
+  },
+  {
+   "id": "bar",
+   "label": "Bars",
+   "type": "choice",
+   "options": [
+    {
+     "value": "amber",
+     "label": "Amber"
+    },
+    {
+     "value": "red",
+     "label": "Red"
+    },
+    {
+     "value": "orange",
+     "label": "Orange"
+    },
+    {
+     "value": "yellow",
+     "label": "Yellow"
+    },
+    {
+     "value": "gold",
+     "label": "Gold"
+    },
+    {
+     "value": "green",
+     "label": "Green"
+    },
+    {
+     "value": "teal",
+     "label": "Teal"
+    },
+    {
+     "value": "blue",
+     "label": "Blue"
+    },
+    {
+     "value": "slate",
+     "label": "Slate"
+    },
+    {
+     "value": "purple",
+     "label": "Purple"
+    },
+    {
+     "value": "pink",
+     "label": "Pink"
+    },
+    {
+     "value": "white",
+     "label": "White"
+    },
+    {
+     "value": "off",
+     "label": "No colour"
+    }
+   ],
+   "default": "amber",
+   "applies": "live",
+   "help": "Buildings whose residents run a bar."
+  },
+  {
+   "id": "weapons",
+   "label": "Weapon shops",
+   "type": "choice",
+   "options": [
+    {
+     "value": "amber",
+     "label": "Amber"
+    },
+    {
+     "value": "red",
+     "label": "Red"
+    },
+    {
+     "value": "orange",
+     "label": "Orange"
+    },
+    {
+     "value": "yellow",
+     "label": "Yellow"
+    },
+    {
+     "value": "gold",
+     "label": "Gold"
+    },
+    {
+     "value": "green",
+     "label": "Green"
+    },
+    {
+     "value": "teal",
+     "label": "Teal"
+    },
+    {
+     "value": "blue",
+     "label": "Blue"
+    },
+    {
+     "value": "slate",
+     "label": "Slate"
+    },
+    {
+     "value": "purple",
+     "label": "Purple"
+    },
+    {
+     "value": "pink",
+     "label": "Pink"
+    },
+    {
+     "value": "white",
+     "label": "White"
+    },
+    {
+     "value": "off",
+     "label": "No colour"
+    }
+   ],
+   "default": "red",
+   "applies": "live",
+   "help": "Shops that mostly sell weapons and crossbows."
+  },
+  {
+   "id": "armour",
+   "label": "Armour and clothing shops",
+   "type": "choice",
+   "options": [
+    {
+     "value": "amber",
+     "label": "Amber"
+    },
+    {
+     "value": "red",
+     "label": "Red"
+    },
+    {
+     "value": "orange",
+     "label": "Orange"
+    },
+    {
+     "value": "yellow",
+     "label": "Yellow"
+    },
+    {
+     "value": "gold",
+     "label": "Gold"
+    },
+    {
+     "value": "green",
+     "label": "Green"
+    },
+    {
+     "value": "teal",
+     "label": "Teal"
+    },
+    {
+     "value": "blue",
+     "label": "Blue"
+    },
+    {
+     "value": "slate",
+     "label": "Slate"
+    },
+    {
+     "value": "purple",
+     "label": "Purple"
+    },
+    {
+     "value": "pink",
+     "label": "Pink"
+    },
+    {
+     "value": "white",
+     "label": "White"
+    },
+    {
+     "value": "off",
+     "label": "No colour"
+    }
+   ],
+   "default": "blue",
+   "applies": "live",
+   "help": "Shops that mostly sell armour and clothing."
+  },
+  {
+   "id": "general",
+   "label": "General stores",
+   "type": "choice",
+   "options": [
+    {
+     "value": "amber",
+     "label": "Amber"
+    },
+    {
+     "value": "red",
+     "label": "Red"
+    },
+    {
+     "value": "orange",
+     "label": "Orange"
+    },
+    {
+     "value": "yellow",
+     "label": "Yellow"
+    },
+    {
+     "value": "gold",
+     "label": "Gold"
+    },
+    {
+     "value": "green",
+     "label": "Green"
+    },
+    {
+     "value": "teal",
+     "label": "Teal"
+    },
+    {
+     "value": "blue",
+     "label": "Blue"
+    },
+    {
+     "value": "slate",
+     "label": "Slate"
+    },
+    {
+     "value": "purple",
+     "label": "Purple"
+    },
+    {
+     "value": "pink",
+     "label": "Pink"
+    },
+    {
+     "value": "white",
+     "label": "White"
+    },
+    {
+     "value": "off",
+     "label": "No colour"
+    }
+   ],
+   "default": "yellow",
+   "applies": "live",
+   "help": "Shops of trade goods and mixed stock."
+  },
+  {
+   "id": "food",
+   "label": "Food shops",
+   "type": "choice",
+   "options": [
+    {
+     "value": "amber",
+     "label": "Amber"
+    },
+    {
+     "value": "red",
+     "label": "Red"
+    },
+    {
+     "value": "orange",
+     "label": "Orange"
+    },
+    {
+     "value": "yellow",
+     "label": "Yellow"
+    },
+    {
+     "value": "gold",
+     "label": "Gold"
+    },
+    {
+     "value": "green",
+     "label": "Green"
+    },
+    {
+     "value": "teal",
+     "label": "Teal"
+    },
+    {
+     "value": "blue",
+     "label": "Blue"
+    },
+    {
+     "value": "slate",
+     "label": "Slate"
+    },
+    {
+     "value": "purple",
+     "label": "Purple"
+    },
+    {
+     "value": "pink",
+     "label": "Pink"
+    },
+    {
+     "value": "white",
+     "label": "White"
+    },
+    {
+     "value": "off",
+     "label": "No colour"
+    }
+   ],
+   "default": "green",
+   "applies": "live",
+   "help": "Shops that mostly sell food."
+  },
+  {
+   "id": "drugs",
+   "label": "Drug and drink shops",
+   "type": "choice",
+   "options": [
+    {
+     "value": "amber",
+     "label": "Amber"
+    },
+    {
+     "value": "red",
+     "label": "Red"
+    },
+    {
+     "value": "orange",
+     "label": "Orange"
+    },
+    {
+     "value": "yellow",
+     "label": "Yellow"
+    },
+    {
+     "value": "gold",
+     "label": "Gold"
+    },
+    {
+     "value": "green",
+     "label": "Green"
+    },
+    {
+     "value": "teal",
+     "label": "Teal"
+    },
+    {
+     "value": "blue",
+     "label": "Blue"
+    },
+    {
+     "value": "slate",
+     "label": "Slate"
+    },
+    {
+     "value": "purple",
+     "label": "Purple"
+    },
+    {
+     "value": "pink",
+     "label": "Pink"
+    },
+    {
+     "value": "white",
+     "label": "White"
+    },
+    {
+     "value": "off",
+     "label": "No colour"
+    }
+   ],
+   "default": "pink",
+   "applies": "live",
+   "help": "Shops that mostly sell rum and narcotics (not bars)."
+  },
+  {
+   "id": "robotics",
+   "label": "Robotics shops",
+   "type": "choice",
+   "options": [
+    {
+     "value": "amber",
+     "label": "Amber"
+    },
+    {
+     "value": "red",
+     "label": "Red"
+    },
+    {
+     "value": "orange",
+     "label": "Orange"
+    },
+    {
+     "value": "yellow",
+     "label": "Yellow"
+    },
+    {
+     "value": "gold",
+     "label": "Gold"
+    },
+    {
+     "value": "green",
+     "label": "Green"
+    },
+    {
+     "value": "teal",
+     "label": "Teal"
+    },
+    {
+     "value": "blue",
+     "label": "Blue"
+    },
+    {
+     "value": "slate",
+     "label": "Slate"
+    },
+    {
+     "value": "purple",
+     "label": "Purple"
+    },
+    {
+     "value": "pink",
+     "label": "Pink"
+    },
+    {
+     "value": "white",
+     "label": "White"
+    },
+    {
+     "value": "off",
+     "label": "No colour"
+    }
+   ],
+   "default": "teal",
+   "applies": "live",
+   "help": "Shops that mostly sell robotic limbs and repair kits."
+  },
+  {
+   "id": "medical",
+   "label": "Doctors",
+   "type": "choice",
+   "options": [
+    {
+     "value": "amber",
+     "label": "Amber"
+    },
+    {
+     "value": "red",
+     "label": "Red"
+    },
+    {
+     "value": "orange",
+     "label": "Orange"
+    },
+    {
+     "value": "yellow",
+     "label": "Yellow"
+    },
+    {
+     "value": "gold",
+     "label": "Gold"
+    },
+    {
+     "value": "green",
+     "label": "Green"
+    },
+    {
+     "value": "teal",
+     "label": "Teal"
+    },
+    {
+     "value": "blue",
+     "label": "Blue"
+    },
+    {
+     "value": "slate",
+     "label": "Slate"
+    },
+    {
+     "value": "purple",
+     "label": "Purple"
+    },
+    {
+     "value": "pink",
+     "label": "Pink"
+    },
+    {
+     "value": "white",
+     "label": "White"
+    },
+    {
+     "value": "off",
+     "label": "No colour"
+    }
+   ],
+   "default": "white",
+   "applies": "live",
+   "help": "Shops that mostly sell first aid kits and splints."
+  },
+  {
+   "id": "books",
+   "label": "Blueprint and map sellers",
+   "type": "choice",
+   "options": [
+    {
+     "value": "amber",
+     "label": "Amber"
+    },
+    {
+     "value": "red",
+     "label": "Red"
+    },
+    {
+     "value": "orange",
+     "label": "Orange"
+    },
+    {
+     "value": "yellow",
+     "label": "Yellow"
+    },
+    {
+     "value": "gold",
+     "label": "Gold"
+    },
+    {
+     "value": "green",
+     "label": "Green"
+    },
+    {
+     "value": "teal",
+     "label": "Teal"
+    },
+    {
+     "value": "blue",
+     "label": "Blue"
+    },
+    {
+     "value": "slate",
+     "label": "Slate"
+    },
+    {
+     "value": "purple",
+     "label": "Purple"
+    },
+    {
+     "value": "pink",
+     "label": "Pink"
+    },
+    {
+     "value": "white",
+     "label": "White"
+    },
+    {
+     "value": "off",
+     "label": "No colour"
+    }
+   ],
+   "default": "purple",
+   "applies": "live",
+   "help": "Shops that mostly sell blueprints and maps."
+  },
+  {
+   "id": "headquarters",
+   "label": "Faction headquarters",
+   "type": "choice",
+   "options": [
+    {
+     "value": "amber",
+     "label": "Amber"
+    },
+    {
+     "value": "red",
+     "label": "Red"
+    },
+    {
+     "value": "orange",
+     "label": "Orange"
+    },
+    {
+     "value": "yellow",
+     "label": "Yellow"
+    },
+    {
+     "value": "gold",
+     "label": "Gold"
+    },
+    {
+     "value": "green",
+     "label": "Green"
+    },
+    {
+     "value": "teal",
+     "label": "Teal"
+    },
+    {
+     "value": "blue",
+     "label": "Blue"
+    },
+    {
+     "value": "slate",
+     "label": "Slate"
+    },
+    {
+     "value": "purple",
+     "label": "Purple"
+    },
+    {
+     "value": "pink",
+     "label": "Pink"
+    },
+    {
+     "value": "white",
+     "label": "White"
+    },
+    {
+     "value": "off",
+     "label": "No colour"
+    }
+   ],
+   "default": "gold",
+   "applies": "live",
+   "help": "A faction's headquarters in a town."
+  },
+  {
+   "id": "barracks",
+   "label": "Barracks and armouries",
+   "type": "choice",
+   "options": [
+    {
+     "value": "amber",
+     "label": "Amber"
+    },
+    {
+     "value": "red",
+     "label": "Red"
+    },
+    {
+     "value": "orange",
+     "label": "Orange"
+    },
+    {
+     "value": "yellow",
+     "label": "Yellow"
+    },
+    {
+     "value": "gold",
+     "label": "Gold"
+    },
+    {
+     "value": "green",
+     "label": "Green"
+    },
+    {
+     "value": "teal",
+     "label": "Teal"
+    },
+    {
+     "value": "blue",
+     "label": "Blue"
+    },
+    {
+     "value": "slate",
+     "label": "Slate"
+    },
+    {
+     "value": "purple",
+     "label": "Purple"
+    },
+    {
+     "value": "pink",
+     "label": "Pink"
+    },
+    {
+     "value": "white",
+     "label": "White"
+    },
+    {
+     "value": "off",
+     "label": "No colour"
+    }
+   ],
+   "default": "slate",
+   "applies": "live",
+   "help": "Where a town's guards live."
+  }
+ ]
+}

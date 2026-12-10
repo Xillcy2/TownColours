@@ -1,0 +1,17 @@
+{
+ "enabled": true,
+ "look": "tint",
+ "strength": 0.7,
+ "signs": true,
+ "bar": "amber",
+ "weapons": "red",
+ "armour": "blue",
+ "general": "yellow",
+ "food": "green",
+ "drugs": "pink",
+ "robotics": "teal",
+ "medical": "white",
+ "books": "purple",
+ "headquarters": "gold",
+ "barracks": "slate"
+}
